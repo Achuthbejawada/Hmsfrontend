@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hospital Management System</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <header>
+        <h1>🏥 Hospital Management System</h1>
+    </header>
+
+    <nav class="navbar">
+        <a href="#" onclick="showPage('dashboard')">Dashboard</a>
+        <a href="#" onclick="showPage('patients')">Patients</a>
+        <a href="#" onclick="showPage('appointments')">Appointments</a>
+        <a href="#" onclick="showPage('staff')">Staff</a>
+    </nav>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="page active">
+        <h2>Dashboard</h2>
+        <div class="cards">
+            <div class="card">Total Patients <h3>120</h3></div>
+            <div class="card">Doctors <h3>25</h3></div>
+            <div class="card">Appointments Today <h3>35</h3></div>
+            <div class="card">Available Beds <h3>15</h3></div>
+        </div>
+    </section>
+
+    <!-- PATIENTS -->
+    <section id="patients" class="page">
+        <h2>Patients List</h2>
+        <table>
+            <tr>
+                <th>ID</th><th>Name</th><th>Age</th><th>Disease</th>
+            </tr>
+            <tr><td>101</td><td>Ramesh</td><td>32</td><td>Fever</td></tr>
+            <tr><td>102</td><td>Suresh</td><td>45</td><td>Covid</td></tr>
+            <tr><td>103</td><td>Anjali</td><td>29</td><td>Migraine</td></tr>
+        </table>
+    </section>
+
+    <!-- APPOINTMENTS -->
+    <section id="appointments" class="page">
+        <h2>Appointments</h2>
+        <table>
+            <tr>
+                <th>ID</th><th>Patient</th><th>Doctor</th><th>Time</th>
+            </tr>
+            <tr><td>1</td><td>Ramesh</td><td>Dr. Kumar</td><td>10:00 AM</td></tr>
+            <tr><td>2</td><td>Suresh</td><td>Dr. Rani</td><td>11:30 AM</td></tr>
+            <tr><td>3</td><td>Anjali</td><td>Dr. Paul</td><td>2:00 PM</td></tr>
+        </table>
+    </section>
+
+    <!-- STAF
